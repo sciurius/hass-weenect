@@ -82,7 +82,7 @@ SENSOR_ENTITY_DESCRIPTIONS: tuple[SensorEntityDescription, ...] = (
         name="Geofence Number",
         key="geofence_number",
         icon="mdi:crosshairs-gps",
-        entity_category=EntityCategory.DIAGNOSTIC,
+#        entity_category=EntityCategory.DIAGNOSTIC,
     ),
 )
 
@@ -126,19 +126,19 @@ LOCATION_SENSOR_ENTITY_DESCRIPTIONS: tuple[SensorEntityDescription, ...] = (
         name="WiFi Zone",
         key="wifi_zone_id",
         icon="mdi:crosshairs-gps",
-        entity_category=EntityCategory.DIAGNOSTIC,
+#        entity_category=EntityCategory.DIAGNOSTIC,
     ),
     SensorEntityDescription(
         name="Direction",
         key="direction",
         icon="mdi:compass-rose",
-        entity_category=EntityCategory.DIAGNOSTIC,
+#        entity_category=EntityCategory.DIAGNOSTIC,
     ),
     SensorEntityDescription(
         name="Geofence Name",
         key="geofence_name",
         icon="mdi:crosshairs-gps",
-        entity_category=EntityCategory.DIAGNOSTIC,
+#        entity_category=EntityCategory.DIAGNOSTIC,
     ),
 )
 
